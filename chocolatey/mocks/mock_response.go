@@ -27,8 +27,7 @@ func NewMockResponse(statusCode int, headers http.Header, body []byte) *resty.Re
 	bodyReader := io.NopCloser(bytes.NewReader(body))
 
 	req := &resty.Request{
-		URL:                "",
-		DoNotParseResponse: false,
+		URL: "",
 	}
 
 	resp := &resty.Response{
